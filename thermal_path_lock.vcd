@@ -1,0 +1,75 @@
+$date
+	Mon Nov 03 19:48:36 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_thermal_path_lock $end
+$var wire 1 ! locked $end
+$var reg 8 " node1_temp [7:0] $end
+$var reg 8 # node2_temp [7:0] $end
+$var reg 8 $ node3_temp [7:0] $end
+$scope module dut $end
+$var wire 8 % node1_temp [7:0] $end
+$var wire 8 & node2_temp [7:0] $end
+$var wire 8 ' node3_temp [7:0] $end
+$var parameter 8 ( THRESHOLD $end
+$var reg 1 ! locked $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b111100 (
+$end
+#0
+$dumpvars
+b101000 '
+b100011 &
+b11110 %
+b101000 $
+b100011 #
+b11110 "
+0!
+$end
+#100000
+b110010 $
+b110010 '
+b101101 #
+b101101 &
+b110111 "
+b110111 %
+#200000
+1!
+b1001011 $
+b1001011 '
+b1000110 #
+b1000110 &
+b1000001 "
+b1000001 %
+#300000
+b1011010 $
+b1011010 '
+b1010101 #
+b1010101 &
+b1010000 "
+b1010000 %
+#400000
+0!
+b110010 $
+b110010 '
+b110111 #
+b110111 &
+b111100 "
+b111100 %
+#500000
+b11110 $
+b11110 '
+b100011 #
+b100011 &
+b101000 "
+b101000 %
+#700000
